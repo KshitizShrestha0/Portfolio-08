@@ -1,0 +1,210 @@
+
+@import "tailwindcss";
+
+/* =========================================
+   LIGHT EDITORIAL — DESIGN SYSTEM
+   Classic Elegance + Modern Minimalism
+========================================= */
+
+:root {
+  /* Primary Color Palette */
+  --color-cream: #F7F5F0;
+  --color-white: #FFFFFF;
+  --color-navy: #17243A;
+  --color-brown: #A66A45;
+  --color-brown-dark: #875033;
+  --color-sage: #87947A;
+  --color-beige: #E5E0D7;
+
+  /* Semantic Colors */
+  --bg: var(--color-cream);
+  --surface: var(--color-white);
+  --text: var(--color-navy);
+  --text-muted: #626B78;
+  --accent: var(--color-brown);
+  --accent-hover: var(--color-brown-dark);
+  --border: var(--color-beige);
+
+  /* Typography */
+  --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --section-spacing: 100px;
+  --navbar-height: 80px;
+
+  /* Effects */
+  --shadow-sm: 0 2px 10px rgba(23, 36, 58, 0.04);
+  --shadow-md: 0 8px 30px rgba(23, 36, 58, 0.07);
+  --shadow-lg: 0 18px 50px rgba(23, 36, 58, 0.10);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+
+  font-family: var(--font-sans);
+  color: var(--text);
+  background: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+  color: var(--color-navy);
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+p {
+  color: var(--text-muted);
+  line-height: 1.75;
+}
+
+small {
+  color: var(--text-muted);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* =========================================
+   INTERACTIVE ELEMENTS
+========================================= */
+
+:focus-visible {
+  outline: 3px solid var(--color-brown);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: #EAD6C7;
+  color: var(--color-navy);
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7B9A9;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brown);
+}
+
+/* =========================================
+   RESPONSIVE FOUNDATIONS
+========================================= */
+
+@media (max-width: 768px) {
+  :root {
+    --section-spacing: 72px;
+    --navbar-height: 70px;
+  }
+
+  html {
+    scroll-padding-top: 75px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --section-spacing: 56px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
