@@ -20,7 +20,7 @@ app.use(helmet());
 // CORS Configuration
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: process.env.CLIENT_URL || "http://localhost:5173",
     credentials: true,
   })
 );
@@ -44,8 +44,6 @@ app.get("/api/v1/health", (req, res) => {
 app.use("/api/v1/auth", authRoutes);
 app.use("/api/v1/github", githubRoutes);
 app.use("/api/v1/projects", projectRoutes);
-
-
 
 // Global Error Handler
 app.use((err, req, res, next) => {
