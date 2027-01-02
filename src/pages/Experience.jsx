@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import {
@@ -52,6 +51,19 @@ const certificates = [
       "Recognized for participation in the 5th COAS Grand Science Exhibition.",
     image: "/certificates/certificate-3.webp",
     icon: FaGraduationCap,
+  },
+  {
+    number: "04",
+    title: "AI for Everyone: From Prompts to Publishing a Website",
+    type: "Digital Certificate",
+    date: "2 January 2027",
+    organization: "HamroSikshya (Zyroq Ventures Pvt. Ltd.)",
+    description:
+      "Successfully completed the AI for Everyone: From Prompts to Publishing a Website course offered by HamroSikshya.",
+    achievement:
+      "Verified certificate (ID: QRN6GE89D6) awarded for dedication, hard work, and commitment to learning.",
+    image: "/certificates/certificate-4.webp",
+    icon: FaCertificate,
   },
 ];
 
