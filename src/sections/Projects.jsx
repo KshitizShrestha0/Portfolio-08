@@ -47,7 +47,7 @@ const projectDetails = {
       "Cloudinary",
       "JWT",
     ],
-    live: "",
+    live: "https://nexora-phi-lyart.vercel.app/",
     status: "In Development",
     preview: nexoraPreview,
   },
